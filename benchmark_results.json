@@ -1,0 +1,212 @@
+[
+  {
+    "dataset_size": 1000,
+    "iterations": 3,
+    "algorithms": {
+      "Repeated Sorting": {
+        "kth_smallest_avg_ms": 0.0313,
+        "kth_smallest_min_ms": 0.0282,
+        "kth_smallest_max_ms": 0.0376,
+        "rank_query_avg_ms": 0.0287,
+        "rank_query_min_ms": 0.0284,
+        "rank_query_max_ms": 0.0293,
+        "update_avg_ms": 0.0037
+      },
+      "Min Heap": {
+        "kth_smallest_avg_ms": 0.4702,
+        "kth_smallest_min_ms": 0.4583,
+        "kth_smallest_max_ms": 0.4832,
+        "rank_query_avg_ms": 0.0104,
+        "rank_query_min_ms": 0.009,
+        "rank_query_max_ms": 0.0118,
+        "update_avg_ms": 0.003
+      },
+      "Fenwick Tree": {
+        "kth_smallest_avg_ms": 0.0015,
+        "kth_smallest_min_ms": 0.0011,
+        "kth_smallest_max_ms": 0.0021,
+        "rank_query_avg_ms": 0.0007,
+        "rank_query_min_ms": 0.0006,
+        "rank_query_max_ms": 0.001,
+        "update_avg_ms": 0.0043
+      },
+      "Order-Statistic Tree": {
+        "kth_smallest_avg_ms": 0.0009,
+        "kth_smallest_min_ms": 0.0006,
+        "kth_smallest_max_ms": 0.0012,
+        "rank_query_avg_ms": 0.0007,
+        "rank_query_min_ms": 0.0006,
+        "rank_query_max_ms": 0.0009,
+        "update_avg_ms": 0.0047
+      }
+    }
+  },
+  {
+    "dataset_size": 5000,
+    "iterations": 3,
+    "algorithms": {
+      "Repeated Sorting": {
+        "kth_smallest_avg_ms": 0.1784,
+        "kth_smallest_min_ms": 0.1574,
+        "kth_smallest_max_ms": 0.2195,
+        "rank_query_avg_ms": 0.159,
+        "rank_query_min_ms": 0.1568,
+        "rank_query_max_ms": 0.1617,
+        "update_avg_ms": 0.0033
+      },
+      "Min Heap": {
+        "kth_smallest_avg_ms": 2.8732,
+        "kth_smallest_min_ms": 2.8414,
+        "kth_smallest_max_ms": 2.8894,
+        "rank_query_avg_ms": 0.0504,
+        "rank_query_min_ms": 0.0502,
+        "rank_query_max_ms": 0.0506,
+        "update_avg_ms": 0.0038
+      },
+      "Fenwick Tree": {
+        "kth_smallest_avg_ms": 0.0015,
+        "kth_smallest_min_ms": 0.0013,
+        "kth_smallest_max_ms": 0.0019,
+        "rank_query_avg_ms": 0.0007,
+        "rank_query_min_ms": 0.0007,
+        "rank_query_max_ms": 0.0008,
+        "update_avg_ms": 3.853
+      },
+      "Order-Statistic Tree": {
+        "kth_smallest_avg_ms": 0.0009,
+        "kth_smallest_min_ms": 0.0007,
+        "kth_smallest_max_ms": 0.001,
+        "rank_query_avg_ms": 0.0008,
+        "rank_query_min_ms": 0.0007,
+        "rank_query_max_ms": 0.0008,
+        "update_avg_ms": 0.0067
+      }
+    }
+  },
+  {
+    "dataset_size": 10000,
+    "iterations": 3,
+    "algorithms": {
+      "Repeated Sorting": {
+        "kth_smallest_avg_ms": 0.5063,
+        "kth_smallest_min_ms": 0.4683,
+        "kth_smallest_max_ms": 0.5677,
+        "rank_query_avg_ms": 0.4969,
+        "rank_query_min_ms": 0.4726,
+        "rank_query_max_ms": 0.5229,
+        "update_avg_ms": 0.0288
+      },
+      "Min Heap": {
+        "kth_smallest_avg_ms": 6.2558,
+        "kth_smallest_min_ms": 6.2284,
+        "kth_smallest_max_ms": 6.3043,
+        "rank_query_avg_ms": 0.0967,
+        "rank_query_min_ms": 0.095,
+        "rank_query_max_ms": 0.0982,
+        "update_avg_ms": 0.0292
+      },
+      "Fenwick Tree": {
+        "kth_smallest_avg_ms": 0.0019,
+        "kth_smallest_min_ms": 0.0016,
+        "kth_smallest_max_ms": 0.0021,
+        "rank_query_avg_ms": 0.0008,
+        "rank_query_min_ms": 0.0008,
+        "rank_query_max_ms": 0.0009,
+        "update_avg_ms": 0.0315
+      },
+      "Order-Statistic Tree": {
+        "kth_smallest_avg_ms": 0.0008,
+        "kth_smallest_min_ms": 0.0007,
+        "kth_smallest_max_ms": 0.001,
+        "rank_query_avg_ms": 0.0007,
+        "rank_query_min_ms": 0.0007,
+        "rank_query_max_ms": 0.0008,
+        "update_avg_ms": 0.0064
+      }
+    }
+  },
+  {
+    "dataset_size": 50000,
+    "iterations": 3,
+    "algorithms": {
+      "Repeated Sorting": {
+        "kth_smallest_avg_ms": 3.8113,
+        "kth_smallest_min_ms": 3.7883,
+        "kth_smallest_max_ms": 3.8529,
+        "rank_query_avg_ms": 3.7801,
+        "rank_query_min_ms": 3.7299,
+        "rank_query_max_ms": 3.814,
+        "update_avg_ms": 0.1393
+      },
+      "Min Heap": {
+        "kth_smallest_avg_ms": 36.1201,
+        "kth_smallest_min_ms": 36.0457,
+        "kth_smallest_max_ms": 36.2606,
+        "rank_query_avg_ms": 0.4766,
+        "rank_query_min_ms": 0.473,
+        "rank_query_max_ms": 0.4824,
+        "update_avg_ms": 0.1371
+      },
+      "Fenwick Tree": {
+        "kth_smallest_avg_ms": 0.0027,
+        "kth_smallest_min_ms": 0.002,
+        "kth_smallest_max_ms": 0.0037,
+        "rank_query_avg_ms": 0.001,
+        "rank_query_min_ms": 0.0009,
+        "rank_query_max_ms": 0.0011,
+        "update_avg_ms": 0.1359
+      },
+      "Order-Statistic Tree": {
+        "kth_smallest_avg_ms": 0.0013,
+        "kth_smallest_min_ms": 0.0012,
+        "kth_smallest_max_ms": 0.0014,
+        "rank_query_avg_ms": 0.0009,
+        "rank_query_min_ms": 0.0008,
+        "rank_query_max_ms": 0.0009,
+        "update_avg_ms": 0.0075
+      }
+    }
+  },
+  {
+    "dataset_size": 100000,
+    "iterations": 3,
+    "algorithms": {
+      "Repeated Sorting": {
+        "kth_smallest_avg_ms": 8.3793,
+        "kth_smallest_min_ms": 8.3052,
+        "kth_smallest_max_ms": 8.4381,
+        "rank_query_avg_ms": 8.3208,
+        "rank_query_min_ms": 8.2502,
+        "rank_query_max_ms": 8.3748,
+        "update_avg_ms": 0.0507
+      },
+      "Min Heap": {
+        "kth_smallest_avg_ms": 76.9031,
+        "kth_smallest_min_ms": 76.7643,
+        "kth_smallest_max_ms": 77.022,
+        "rank_query_avg_ms": 0.9599,
+        "rank_query_min_ms": 0.9415,
+        "rank_query_max_ms": 0.9757,
+        "update_avg_ms": 0.0512
+      },
+      "Fenwick Tree": {
+        "kth_smallest_avg_ms": 0.0027,
+        "kth_smallest_min_ms": 0.0025,
+        "kth_smallest_max_ms": 0.0029,
+        "rank_query_avg_ms": 0.0012,
+        "rank_query_min_ms": 0.0011,
+        "rank_query_max_ms": 0.0012,
+        "update_avg_ms": 0.052
+      },
+      "Order-Statistic Tree": {
+        "kth_smallest_avg_ms": 0.0015,
+        "kth_smallest_min_ms": 0.0014,
+        "kth_smallest_max_ms": 0.0016,
+        "rank_query_avg_ms": 0.0009,
+        "rank_query_min_ms": 0.0009,
+        "rank_query_max_ms": 0.001,
+        "update_avg_ms": 0.0092
+      }
+    }
+  }
+]

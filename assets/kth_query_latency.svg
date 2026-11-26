@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" style="background:#ffffff; font-family:-apple-system, sans-serif;">
+<text x="360.0" y="32" font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle">k-th Smallest Query Runtime Comparison (Lower is Better)</text>
+<line x1="80" y1="360.0" x2="560" y2="360.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="70" y="364.0" font-size="11" fill="#64748b" text-anchor="end">0.00</text>
+<line x1="80" y1="300.0" x2="560" y2="300.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="70" y="304.0" font-size="11" fill="#64748b" text-anchor="end">15.38</text>
+<line x1="80" y1="240.0" x2="560" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="70" y="244.0" font-size="11" fill="#64748b" text-anchor="end">30.76</text>
+<line x1="80" y1="180.0" x2="560" y2="180.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="70" y="184.0" font-size="11" fill="#64748b" text-anchor="end">46.14</text>
+<line x1="80" y1="120.0" x2="560" y2="120.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="70" y="124.0" font-size="11" fill="#64748b" text-anchor="end">61.52</text>
+<line x1="80" y1="60.0" x2="560" y2="60.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="70" y="64.0" font-size="11" fill="#64748b" text-anchor="end">76.90</text>
+<text transform="rotate(-90)" x="-210.0" y="24" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Latency (ms)</text>
+<line x1="80.0" y1="360" x2="80.0" y2="365" stroke="#94a3b8" stroke-width="1" />
+<text x="80.0" y="382" font-size="11" fill="#64748b" text-anchor="middle">1,000</text>
+<line x1="200.0" y1="360" x2="200.0" y2="365" stroke="#94a3b8" stroke-width="1" />
+<text x="200.0" y="382" font-size="11" fill="#64748b" text-anchor="middle">5,000</text>
+<line x1="320.0" y1="360" x2="320.0" y2="365" stroke="#94a3b8" stroke-width="1" />
+<text x="320.0" y="382" font-size="11" fill="#64748b" text-anchor="middle">10,000</text>
+<line x1="440.0" y1="360" x2="440.0" y2="365" stroke="#94a3b8" stroke-width="1" />
+<text x="440.0" y="382" font-size="11" fill="#64748b" text-anchor="middle">50,000</text>
+<line x1="560.0" y1="360" x2="560.0" y2="365" stroke="#94a3b8" stroke-width="1" />
+<text x="560.0" y="382" font-size="11" fill="#64748b" text-anchor="middle">100,000</text>
+<text x="320.0" y="408" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Dataset Size (Number of Elements)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round" points="80.0,359.87789829018595 200.0,359.3040592641909 320.0,358.02491707096334 440.0,345.1320687982669 560.0,327.31224098898485" />
+<circle cx="80.0" cy="359.87789829018595" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="200.0" cy="359.3040592641909" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="320.0" cy="358.02491707096334" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="440.0" cy="345.1320687982669" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="560.0" cy="327.31224098898485" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" />
+<polyline fill="none" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round" points="80.0,358.16574364362424 200.0,348.7916091809043 320.0,335.59604229218326 440.0,219.09501697590864 560.0,60.0" />
+<circle cx="80.0" cy="358.16574364362424" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="200.0" cy="348.7916091809043" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="320.0" cy="335.59604229218326" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="440.0" cy="219.09501697590864" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="560.0" cy="60.0" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.5" />
+<polyline fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linejoin="round" points="80.0,359.99414848036037 200.0,359.99414848036037 320.0,359.99258807512314 440.0,359.9894672646486 560.0,359.9894672646486" />
+<circle cx="80.0" cy="359.99414848036037" r="4" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="200.0" cy="359.99414848036037" r="4" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="320.0" cy="359.99258807512314" r="4" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="440.0" cy="359.9894672646486" r="4" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="560.0" cy="359.9894672646486" r="4" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" />
+<polyline fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round" points="80.0,359.9964890882162 200.0,359.9964890882162 320.0,359.99687918952554 440.0,359.994928682979 560.0,359.99414848036037" />
+<circle cx="80.0" cy="359.9964890882162" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="200.0" cy="359.9964890882162" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="320.0" cy="359.99687918952554" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="440.0" cy="359.994928682979" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5" />
+<circle cx="560.0" cy="359.99414848036037" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5" />
+<line x1="580" y1="80" x2="598" y2="80" stroke="#2563eb" stroke-width="3" />
+<circle cx="589" cy="80" r="3.5" fill="#2563eb" />
+<text x="606" y="84" font-size="11" font-weight="600" fill="#1e293b">Repeated Sorting</text>
+<line x1="580" y1="106" x2="598" y2="106" stroke="#d97706" stroke-width="3" />
+<circle cx="589" cy="106" r="3.5" fill="#d97706" />
+<text x="606" y="110" font-size="11" font-weight="600" fill="#1e293b">Min Heap</text>
+<line x1="580" y1="132" x2="598" y2="132" stroke="#8b5cf6" stroke-width="3" />
+<circle cx="589" cy="132" r="3.5" fill="#8b5cf6" />
+<text x="606" y="136" font-size="11" font-weight="600" fill="#1e293b">Fenwick Tree</text>
+<line x1="580" y1="158" x2="598" y2="158" stroke="#10b981" stroke-width="3" />
+<circle cx="589" cy="158" r="3.5" fill="#10b981" />
+<text x="606" y="162" font-size="11" font-weight="600" fill="#1e293b">Order-Statistic Tree</text>
+</svg>
