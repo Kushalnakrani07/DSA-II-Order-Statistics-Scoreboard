@@ -39,5 +39,30 @@ class TestFenwick(unittest.TestCase):
         self.assertEqual(sb.find_rank(20), 2)
         self.assertEqual(sb.find_rank(30), 4)
 
+    def test_dynamic_novel_score_insertion(self):
+        sb = FenwickScoreboard([])
+        sb.add_score(50)
+        self.assertEqual(sb.find_kth_smallest(1), 50)
+        self.assertEqual(sb.find_rank(50), 1)
+
+        sb.add_score(25)
+        self.assertEqual(sb.find_kth_smallest(1), 25)
+        self.assertEqual(sb.find_kth_smallest(2), 50)
+        self.assertEqual(sb.find_rank(50), 2)
+
+        # Duplicate addition
+        sb.add_score(25)
+        self.assertEqual(sb.find_kth_smallest(1), 25)
+        self.assertEqual(sb.find_kth_smallest(2), 25)
+        self.assertEqual(sb.find_kth_smallest(3), 50)
+
+        # Removal
+        self.assertTrue(sb.remove_score(25))
+        self.assertEqual(sb.find_kth_smallest(1), 25)
+        self.assertEqual(sb.find_kth_smallest(2), 50)
+
+        # Non-existent removal
+        self.assertFalse(sb.remove_score(999))
+
 if __name__ == "__main__":
     unittest.main()

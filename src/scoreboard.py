@@ -3,6 +3,8 @@ Scoreboard Manager coordinating players, scores, and order-statistic queries.
 Maintains player records and synchronizes with underlying algorithm implementations.
 """
 
+from __future__ import annotations
+
 from typing import Dict, Any, List, Optional
 from .algorithms import (
     RepeatedSortingScoreboard,
@@ -92,12 +94,12 @@ class ScoreboardManager:
     def get_all_scores(self) -> List[float | int]:
         return [p["score"] for p in self.players.values()]
 
-    def get_scoreboard_table(self) -> List[Dict[str, Any]]:
+    def get_scoreboard_table(self, descending: bool = False) -> List[Dict[str, Any]]:
         """
         Returns full list of players with their calculated ranks.
         Rank definition: (Count of scores strictly smaller) + 1.
-        Sorted by score descending (or ascending). We provide both:
-        Sorted by score descending for standard leaderboard, with official competition ranks.
+        By default, sorted ascending by score (order-statistics view).
+        Set descending=True for traditional high-score leaderboard view.
         """
         if not self.players:
             return []
@@ -113,8 +115,7 @@ class ScoreboardManager:
                 "rank": rank
             })
 
-        # Sort table by score ascending (for order statistics clarity) or descending
-        table.sort(key=lambda x: (x["score"], x["name"]))
+        table.sort(key=lambda x: (x["score"], x["name"]), reverse=descending)
         return table
 
     def get_statistics_summary(self) -> Dict[str, Any]:
@@ -140,18 +141,22 @@ class ScoreboardManager:
         """
         Queries the k-th smallest score using selected algorithm or all algorithms
         to verify cross-consistency.
+        Supports aliases: 'ost', 'heap', 'fenwick', 'sorting', 'all'.
         """
+        algo = algorithm.lower().strip()
         results = {}
-        if algorithm in ("repeated_sorting", "all"):
+        if algo in ("repeated_sorting", "sorting", "sort", "all"):
             results["repeated_sorting"] = self.algo_repeated_sorting.find_kth_smallest(k)
-        if algorithm in ("min_heap", "all"):
+        if algo in ("min_heap", "heap", "all"):
             results["min_heap"] = self.algo_min_heap.find_kth_smallest(k)
-        if algorithm in ("fenwick", "all"):
+        if algo in ("fenwick", "fenwick_tree", "bit", "all"):
             results["fenwick"] = self.algo_fenwick.find_kth_smallest(k)
-        if algorithm in ("order_statistic_tree", "all"):
+        if algo in ("order_statistic_tree", "ost", "avl", "tree", "all"):
             results["order_statistic_tree"] = self.algo_ost.find_kth_smallest(k)
 
-        # Cross-validation check
+        if not results:
+            raise ValueError(f"Unknown algorithm: '{algorithm}'. Choose from: 'all', 'repeated_sorting', 'min_heap', 'fenwick', 'order_statistic_tree'.")
+
         values = list(results.values())
         is_consistent = all(v == values[0] for v in values) if values else True
 
@@ -165,16 +170,21 @@ class ScoreboardManager:
     def query_rank(self, score: float | int, algorithm: str = "all") -> Dict[str, Any]:
         """
         Queries the rank of a score using selected algorithm or all algorithms.
+        Supports aliases: 'ost', 'heap', 'fenwick', 'sorting', 'all'.
         """
+        algo = algorithm.lower().strip()
         results = {}
-        if algorithm in ("repeated_sorting", "all"):
+        if algo in ("repeated_sorting", "sorting", "sort", "all"):
             results["repeated_sorting"] = self.algo_repeated_sorting.find_rank(score)
-        if algorithm in ("min_heap", "all"):
+        if algo in ("min_heap", "heap", "all"):
             results["min_heap"] = self.algo_min_heap.find_rank(score)
-        if algorithm in ("fenwick", "all"):
+        if algo in ("fenwick", "fenwick_tree", "bit", "all"):
             results["fenwick"] = self.algo_fenwick.find_rank(score)
-        if algorithm in ("order_statistic_tree", "all"):
+        if algo in ("order_statistic_tree", "ost", "avl", "tree", "all"):
             results["order_statistic_tree"] = self.algo_ost.find_rank(score)
+
+        if not results:
+            raise ValueError(f"Unknown algorithm: '{algorithm}'. Choose from: 'all', 'repeated_sorting', 'min_heap', 'fenwick', 'order_statistic_tree'.")
 
         values = list(results.values())
         is_consistent = all(v == values[0] for v in values) if values else True

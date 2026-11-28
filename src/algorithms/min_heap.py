@@ -20,6 +20,8 @@ determining how many elements are strictly smaller than an arbitrary value x
 cannot prune subtrees in O(log N); it requires inspecting every node, degrading to O(N).
 """
 
+from __future__ import annotations
+
 class CustomMinHeap:
     """
     Zero-indexed binary min-heap implemented from first principles.

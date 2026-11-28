@@ -11,6 +11,8 @@ Academic Characteristics:
 - Space Complexity: O(N) auxiliary space for sorted copy
 """
 
+from __future__ import annotations
+
 class RepeatedSortingScoreboard:
     """
     Maintains a list of scores and answers order-statistic queries by

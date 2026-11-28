@@ -20,6 +20,8 @@ Academic Topic Focus:
     without rebuilding!
 """
 
+from __future__ import annotations
+
 class OSTNode:
     __slots__ = ('score', 'count', 'size', 'height', 'left', 'right')
 

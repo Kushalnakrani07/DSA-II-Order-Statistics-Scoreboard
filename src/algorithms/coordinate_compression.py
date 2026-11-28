@@ -18,6 +18,8 @@ the compressor must insert the new value and re-sort (O(U log U)), and the entir
 Fenwick Tree frequencies must be rebuilt or mapped dynamically.
 """
 
+from __future__ import annotations
+
 class CoordinateCompressor:
     """
     Compresses an arbitrary set of numeric scores into a 1-indexed dense coordinate space.

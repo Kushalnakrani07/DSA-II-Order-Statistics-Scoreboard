@@ -12,6 +12,8 @@ Academic Characteristics:
 - Space Complexity: O(U) auxiliary space where U is universe size.
 """
 
+from __future__ import annotations
+
 try:
     from .coordinate_compression import CoordinateCompressor
 except ImportError:

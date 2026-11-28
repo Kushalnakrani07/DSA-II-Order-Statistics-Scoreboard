@@ -64,6 +64,7 @@ dsa2-scoreboard-order-statistics/
     ├── test_sorting.py              # Sorting unit tests
     ├── test_heap.py                 # Min-heap unit tests
     ├── test_fenwick.py              # Fenwick & Binary Lifting unit tests
+    ├── test_ost.py                  # Augmented OST AVL Tree & invariants unit tests
     └── test_all_edge_cases.py       # All 10 Case Study edge cases + cross-verification
 ```
 
@@ -118,7 +119,7 @@ Benchmarks were executed on identical, reproducible datasets of increasing scale
 ```bash
 python3 -m unittest discover -s tests -p "test_*.py" -v
 ```
-*(All 22 unit tests verify edge cases and pass with 0 errors in $< 0.01\text{ s}$).*
+*(All 29 unit tests verify edge cases, AVL balancing, Fenwick lifting, and pass with 0 errors in $< 0.01\text{ s}$, compatible with Python 3.9+).*
 
 ### 2. Launch the Interactive Terminal CLI (for Viva Demonstration)
 ```bash
