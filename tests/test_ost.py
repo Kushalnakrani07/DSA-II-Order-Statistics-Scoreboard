@@ -128,5 +128,21 @@ class TestOrderStatisticTree(unittest.TestCase):
         with self.assertRaises(IndexError):
             sb.find_kth_smallest(2)
 
+    def test_interleaved_insert_update_delete_invariants(self):
+        """Verify AVL invariants and order statistics across mixed negative, float, and duplicate updates."""
+        sb = OrderStatisticScoreboard([-5.5, 0, 12.25, 12.25, 42])
+        self._verify_avl_and_size_invariants(sb.tree.root)
+        self.assertEqual(sb.find_kth_smallest(1), -5.5)
+        self.assertEqual(sb.find_kth_smallest(5), 42)
+
+        self.assertTrue(sb.update_score(12.25, 99.5))
+        self.assertEqual(sb.find_kth_smallest(5), 99.5)
+        self._verify_avl_and_size_invariants(sb.tree.root)
+
+        self.assertTrue(sb.remove_score(-5.5))
+        self.assertEqual(sb.size(), 4)
+        self.assertEqual(sb.find_rank(0), 1)
+        self._verify_avl_and_size_invariants(sb.tree.root)
+
 if __name__ == "__main__":
     unittest.main()
